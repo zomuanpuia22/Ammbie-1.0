@@ -15,7 +15,7 @@ import analyzer
 import database
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-STATIC_DIR = os.path.join(BASE_DIR, "static")
+STATIC_DIR = os.path.join(BASE_DIR, "frontend")
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="")
 app.config["JSON_SORT_KEYS"] = False
